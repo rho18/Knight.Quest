@@ -1,0 +1,21 @@
+body { margin:0; overflow:hidden; background:black; }
+
+canvas {
+  width:100vw;
+  height:100vh;
+}
+
+.controls {
+  position:fixed;
+  bottom:10px;
+  width:100%;
+  text-align:center;
+}
+
+button {
+  font-size:22px;
+  padding:15px;
+  margin:5px;
+  border:none;
+  border-radius:12px;
+}
